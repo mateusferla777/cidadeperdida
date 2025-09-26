@@ -1,0 +1,16 @@
+body {
+    background-color: darkgreen
+    color: white
+    font-family:font-family: "SUSE Mono", sans-serif;
+    display: flex;
+    justify-content: center;
+    aling-items: center;
+    height: 700px
+    margin: 0;
+}
+
+button{
+    background-color: aquamarine
+    color white
+    font-family:font-family: "SUSE Mono", sans-serif;
+}
